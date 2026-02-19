@@ -1,0 +1,22 @@
+{
+  "transaction": {
+    "transactionID": [
+      "60375960993150"
+    ],
+    "accountNumber": [
+      "202433693"
+    ],
+    "date": [
+      "2026-02-14"
+    ],
+    "transactionType": [
+      "Deposit"
+    ],
+    "amount": [
+      "5000.00"
+    ],
+    "remainingBalance": [
+      "15000.00"
+    ]
+  }
+}

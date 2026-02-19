@@ -1,0 +1,19 @@
+{
+  "Politician": {
+    "Name": [
+      "Franchesca Untalan"
+    ],
+    "Address": [
+      "Tuktukan, Guiguinto, Bulacan"
+    ],
+    "Age": [
+      "48"
+    ],
+    "Position": [
+      "Mayor"
+    ],
+    "Platform": [
+      "Healthcare Reforming"
+    ]
+  }
+}

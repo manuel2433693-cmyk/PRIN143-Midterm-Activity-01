@@ -1,0 +1,22 @@
+{
+  "student": {
+    "studentID": [
+      "2024001"
+    ],
+    "name": [
+      "Juan Dela Cruz"
+    ],
+    "course": [
+      "BS Information Technology"
+    ],
+    "yearLevel": [
+      "2"
+    ],
+    "email": [
+      "juan.delacruz@email.com"
+    ],
+    "status": [
+      "Enrolled"
+    ]
+  }
+}

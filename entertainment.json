@@ -1,0 +1,22 @@
+{
+  "movies": {
+    "Name": [
+      "Pitch Perfect"
+    ],
+    "MovieID": [
+      "2433693"
+    ],
+    "MoviePrice": [
+      "11.99"
+    ],
+    "MovieDesc": [
+      "Pitch Perfect is a 2012 musical comedy following a college freshman who reluctantly joins an all-girls a cappella group, ultimately transforming their traditional performances into modern, high-energy mash-ups to compete at the top of collegiate music competitions."
+    ],
+    "MovieCategory": [
+      "Comedy"
+    ],
+    "TicketStock": [
+      "58"
+    ]
+  }
+}

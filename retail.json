@@ -1,0 +1,22 @@
+{
+  "products": {
+    "Name": [
+      "Wireless Earphones"
+    ],
+    "ProdID": [
+      "2433693"
+    ],
+    "ProdPrice": [
+      "11.99"
+    ],
+    "ProdDesc": [
+      "Wireless earphones for more convenience!"
+    ],
+    "ProdCategory": [
+      "Gadgets"
+    ],
+    "ProdStock": [
+      "37"
+    ]
+  }
+}
